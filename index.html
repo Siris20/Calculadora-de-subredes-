@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Subredes</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>CALCULADORA DE SUBREDES</h1>
+        <h3>Diego Osiris Guardado Frias</h3>
+        <h3>22050041</h3>
+    </header>
+
+    <div class="contenedor_opciones">
+        <p>Ingrese los datos que se le piden para subnetear su red</p>
+        <input type="text" id="network" placeholder="Red a subnetear (ej. 192.168.1.0)">
+        <input type="number" id="num_subredes" placeholder="Número de subredes" min="1">
+        <br>
+        <button onclick="calcularSubredes()">Calcular Subredes</button>
+    </div>
+
+    <div class="centrar">
+        <table id="tablaSubredes">
+            <thead>
+                <tr class="tabla">
+                    <th>Dirección de Red</th>
+                    <th>Rango</th>
+                    <th>Broadcast</th>
+                    <th>Máscara</th>
+                </tr>
+            </thead>
+            <tbody id="tablaBody"></tbody>
+        </table>
+    </div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
